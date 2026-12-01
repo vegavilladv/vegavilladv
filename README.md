@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm David Vega Villa</h1>
+<h1 align="center">Hi 👋, I'm David Vega-Villa</h1>
 
 <h3 align="center">
   Psychologist interested in Cognitive Neuroscience, Human Behaviour,
